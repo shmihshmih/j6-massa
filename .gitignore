@@ -1,0 +1,5 @@
+.deps/
+.zig-cache/
+build/
+dist/
+*.pdb
